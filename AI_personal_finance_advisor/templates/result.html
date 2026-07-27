@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Finance Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📊 AI Financial Analysis</h2>
+
+<h3>Salary : ₹{{ salary }}</h3>
+
+<h3>Total Expense : ₹{{ total_expense}}</h3>
+
+<h3>Savings : ₹{{ savings }}</h3>
+
+<hr>
+
+<h3>🤖 AI Suggestions</h3>
+
+<ul>
+
+{% for suggestion in suggestions %}
+
+<li>{{ suggestion }}</li>
+
+{% endfor %}
+
+</ul>
+<hr>
+
+<h3>💰 AI Saving Plan</h3>
+
+<p>🍔 Food - Reduce ₹{{ food_save }}</p>
+
+<p>🛍 Shopping - Reduce ₹{{ shopping_save }}</p>
+
+<p>🎬 Entertainment - Reduce ₹{{ entertainment_save }}</p>
+
+<p>🚗 Travel - Reduce ₹{{ travel_save }}</p>
+
+<p>💡 Electricity - Reduce ₹{{ electricity_save }}</p>
+
+<hr>
+
+<h3>Total Possible Saving : ₹{{ total_possible_save }}</h3>
+
+<h3>🎯 Expected Savings This Month : ₹{{ expected_savings }}</h3>
+<br>
+
+<a href="/dashboard">
+<button class="btn">Back to Dashboard</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

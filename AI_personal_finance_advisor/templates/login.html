@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | AI Personal Finance Advisor</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="login-box">
+        <center>
+        <h1>💰 AI Personal Finance Advisor</h1>
+
+        <p>Welcome Back</p>
+
+        <form method="POST" action="/login">
+
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <input type="password" name="password" placeholder="Enter Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="register">
+            Don't have an account?
+            <a href="/register">Register</a>
+        </p>
+        </center>
+    </div>
+
+</div>
+
+</body>
+</html>
